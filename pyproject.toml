@@ -93,6 +93,7 @@ dev = [
     "pytest-cov>=5.0.0,<7.0.0", # Pin <7.0 to fix nbmake subprocess tracking
     "pytest-xdist>=3.8.0",
     "nbmake>=1.5.5",            # Treat notebooks as unit tests
+    "tomli>=2.0; python_version < '3.11'", # stdlib tomllib for notebook tests on 3.10
     # --- Documentation ---
     "mystmd>=1.3.0",            # Python MyST CLI for docs building
     "quartodoc>=0.11.1",        # Converts code docstrings to markdown
