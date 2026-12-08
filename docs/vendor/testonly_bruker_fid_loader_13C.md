@@ -15,12 +15,18 @@ kernelspec:
 ```{code-cell} ipython3
 :tags: [remove-cell]
 
+import sys
+
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib_inline.backend_inline
 import xarray as xr
 from pathlib import Path
-import tomllib  # Python 3.11+ built-in TOML parser
+
+if sys.version_info >= (3, 11):
+    import tomllib
+else:
+    import tomli as tomllib  # same API; tomllib entered the stdlib in 3.11
 
 # xmris imports
 from xmris.vendor.bruker import reshape_bruker_raw, build_fid

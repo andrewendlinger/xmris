@@ -3518,6 +3518,7 @@ dev = [
     { name = "pytest-xdist" },
     { name = "quartodoc" },
     { name = "ruff" },
+    { name = "tomli", marker = "python_full_version < '3.11'" },
 ]
 
 [package.metadata]
@@ -3552,6 +3553,7 @@ dev = [
     { name = "pytest-xdist", specifier = ">=3.8.0" },
     { name = "quartodoc", specifier = ">=0.11.1" },
     { name = "ruff", specifier = ">=0.9.0" },
+    { name = "tomli", marker = "python_full_version < '3.11'", specifier = ">=2.0" },
 ]
 
 [[package]]
